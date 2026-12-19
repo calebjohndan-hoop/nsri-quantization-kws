@@ -1,6 +1,6 @@
 # Accuracy vs synthesized MAC cell count in quantization-aware keyword spotting
 
-Code, logs and result tables for a small student research study (NSRI AI Research Foundations, Build 7). This is a research record, not a product or a library.
+Code, logs and result tables for a small student research study (NSRI AI Research Foundations). This is a research record, not a product or a library.
 
 ## Question
 
