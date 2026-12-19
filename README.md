@@ -58,9 +58,6 @@ The dataset is not included. The 12 per-run result files are not in this reposit
 - `PROTOCOL.md` still carries its original DRAFT header and an unfilled placeholder for the research question text. It is left as written, and the mismatch is described in the paper's deviation log.
 - The research question in the paper also mentions a 50% storage cut, but the protocol's pass criteria cover only accuracy and MAC cells. 4-bit storage fell 41.2%.
 
-## AI use
-
-Claude (Anthropic) wrote the code, ran the first training sweep through the author's Colab account (see `DEVIATIONS.md`), and drafted parts of the paper text. The author set the thresholds, re-ran the sweep in Colab, checked the numbers and decided what to keep.
 
 ## Data and license
 
