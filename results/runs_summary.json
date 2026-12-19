@@ -1,0 +1,125 @@
+{
+ "note": "Per-run numbers read from the saved run files on Colab (rounded to 4 decimals). Originals remain in the Colab session at /content/results/runs/.",
+ "runs": [
+  {
+   "bits": 2,
+   "seed": 0,
+   "epochs": 30,
+   "best_val_acc": 41.5485,
+   "test_acc": 40.0573,
+   "max_weight_levels_per_channel": 3,
+   "total_bytes": 10196,
+   "train_seconds": 125
+  },
+  {
+   "bits": 2,
+   "seed": 1,
+   "epochs": 30,
+   "best_val_acc": 42.8539,
+   "test_acc": 40.5483,
+   "max_weight_levels_per_channel": 3,
+   "total_bytes": 10196,
+   "train_seconds": 124
+  },
+  {
+   "bits": 2,
+   "seed": 2,
+   "epochs": 30,
+   "best_val_acc": 41.3459,
+   "test_acc": 40.446,
+   "max_weight_levels_per_channel": 3,
+   "total_bytes": 10196,
+   "train_seconds": 124
+  },
+  {
+   "bits": 4,
+   "seed": 0,
+   "epochs": 30,
+   "best_val_acc": 92.4375,
+   "test_acc": 92.4714,
+   "max_weight_levels_per_channel": 15,
+   "total_bytes": 15700,
+   "train_seconds": 125
+  },
+  {
+   "bits": 4,
+   "seed": 1,
+   "epochs": 30,
+   "best_val_acc": 92.5276,
+   "test_acc": 92.4304,
+   "max_weight_levels_per_channel": 15,
+   "total_bytes": 15700,
+   "train_seconds": 125
+  },
+  {
+   "bits": 4,
+   "seed": 2,
+   "epochs": 30,
+   "best_val_acc": 92.8427,
+   "test_acc": 92.5736,
+   "max_weight_levels_per_channel": 15,
+   "total_bytes": 15700,
+   "train_seconds": 125
+  },
+  {
+   "bits": 8,
+   "seed": 0,
+   "epochs": 30,
+   "best_val_acc": 93.788,
+   "test_acc": 93.5556,
+   "max_weight_levels_per_channel": 61,
+   "total_bytes": 26708,
+   "train_seconds": 125
+  },
+  {
+   "bits": 8,
+   "seed": 1,
+   "epochs": 30,
+   "best_val_acc": 93.8555,
+   "test_acc": 94.1285,
+   "max_weight_levels_per_channel": 62,
+   "total_bytes": 26708,
+   "train_seconds": 125
+  },
+  {
+   "bits": 8,
+   "seed": 2,
+   "epochs": 30,
+   "best_val_acc": 93.5854,
+   "test_acc": 93.8421,
+   "max_weight_levels_per_channel": 62,
+   "total_bytes": 26708,
+   "train_seconds": 124
+  },
+  {
+   "bits": 32,
+   "seed": 0,
+   "epochs": 30,
+   "best_val_acc": 94.0131,
+   "test_acc": 93.8421,
+   "max_weight_levels_per_channel": null,
+   "total_bytes": 92720,
+   "train_seconds": 45
+  },
+  {
+   "bits": 32,
+   "seed": 1,
+   "epochs": 30,
+   "best_val_acc": 93.788,
+   "test_acc": 94.0876,
+   "max_weight_levels_per_channel": null,
+   "total_bytes": 92720,
+   "train_seconds": 45
+  },
+  {
+   "bits": 32,
+   "seed": 2,
+   "epochs": 30,
+   "best_val_acc": 93.8105,
+   "test_acc": 94.599,
+   "max_weight_levels_per_channel": null,
+   "total_bytes": 92720,
+   "train_seconds": 47
+  }
+ ]
+}
